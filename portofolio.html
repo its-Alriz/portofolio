@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Alwi Rizky</title>
+    <style>
+        /* CSS: Mengatur Tampilan dan Warna */
+        body {
+            background-color: #121212; /* Tema gelap */
+            color: #ffffff; /* Teks berwarna putih */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 20px 20px;
+        }
+
+        h1 {
+            color: #00adb5; /* Warna aksen biru kehijauan modern */
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            font-size: 1.2rem;
+            color: #aaaaaa;
+        }
+
+        .kartu-profil {
+            width: 90%;
+            max-width: 600px;
+            background-color: #1e1e1e; /* Warna abu-abu gelap untuk kotak */
+            padding: 30px;
+            border-radius: 12px; /* Sudut melengkung */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5); /* Efek bayangan */
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .tombol {
+            background-color: #00adb5;
+            color: #121212;
+            border: none;
+            padding: 12px 24px;
+            font-size: 1rem;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .tombol:hover {
+            background-color: #007a80; /* Warna tombol berubah saat disentuh mouse */
+        }
+
+        footer {
+            margin-top: 40px;
+            color: #555555;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HTML: Mengatur Kerangka dan Isi Konten -->
+    <header>
+        <h1>Halo, Saya Alwi Rizky</h1>
+        <p class="subtitle">Mahasiswa Teknik | Cybersecurity Enthusiast | Digital Creator</p>
+    </header>
+
+    <div class="kartu-profil">
+        <h2>Tentang Saya</h2>
+        <p>Saya sedang mendalami dunia keamanan siber (khususnya penetration testing & jaringan) dan sangat tertarik dengan eksplorasi AI untuk pembuatan logo dan video. Selamat datang di portofolio sederhana saya!</p>
+        
+        <button class="tombol" onclick="sapaPengunjung()">Hubungi Saya</button>
+    </div>
+
+    <footer>
+        &copy; 2026 Alwi Rizky. Dibuat dengan Vibe Coding.
+    </footer>
+
+    <!-- JavaScript: Mengatur Interaksi -->
+    <script>
+        function sapaPengunjung() {
+            alert("Terima kasih sudah mampir! Ini adalah contoh interaksi menggunakan JavaScript.");
+        }
+    </script>
+
+</body>
+</html>
